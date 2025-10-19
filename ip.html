@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مشروع: مبادرة إعادة التدوير الذكية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <title>حقوق الملكية الفكرية — GreenCode</title>
+
+  <style>
+    /* Scoped styles for IP page to match site design */
+    body{ background: var(--bg); color:#d8e2eb; }
+    .ip-wrap{ padding: 2rem 0; }
+    .ip-card{
+      background: var(--card);
+      border:1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.2rem 1rem;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.4);
+    }
+    .ip-card h1, .ip-card h2, .ip-card h3{ color:#eaf2f9; margin-top:0.2rem; }
+    .ip-lead{ color: var(--muted); margin: 0.25rem 0 1rem; }
+    .ip-actions{ margin-top:1.1rem; display:flex; gap:.6rem; flex-wrap:wrap; }
+    .ip-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .ip-grid ul{ margin:0; padding-inline-start: 20px; }
+    @media (max-width: 720px){
+      .ip-grid{ grid-template-columns: 1fr; }
+    }
+  </style>
+
+
+  <style>
+    /* Force dark background & readable text on the IP page */
+    html, body { background: #0f1724 !important; color: #eaf2f9; }
+    .ip-wrap{ padding: 2rem 0; }
+    .ip-card{
+      background: rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.06);
+      border-radius: 12px;
+      padding: 1.2rem 1.2rem 1rem;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.4);
+    }
+    .ip-card h1, .ip-card h2, .ip-card h3{ color:#ffffff; margin-top:0.2rem; }
+    .ip-lead{ color: #b8c2cc; margin: 0.25rem 0 1rem; }
+    .ip-actions{ margin-top:1.1rem; display:flex; gap:.6rem; flex-wrap:wrap; }
+    .ip-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .ip-grid ul{ margin:0; padding-inline-start: 20px; }
+    @media (max-width: 720px){
+      .ip-grid{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="top">
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Green<span class="accent">Code</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="قائمة">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">عن المبادرة</a></li>
+          <li><a href="#how">كيف نعمل</a></li>
+          <li><a href="#features">المزايا</a></li>
+          <li><a href="#gallery">معرض</a></li>
+          <li><a href="#contact" class="btn-outline">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+<main class="ip-wrap">
+  <section class="container">
+    <div class="breadcrumbs" aria-label="مسار التنقل" style="margin-bottom: 1rem;">
+      <a class="btn-outline" href="index.html">العودة إلى الصفحة الرئيسية</a>
+    </div>
+    <div class="ip-card">
+      <h1>حقوق الملكية الفكرية</h1>
+      <p class="ip-lead">هذا العمل أُنجز لأغراض تعليمية، وتعود حقوقه الفكرية إلى مُعدّي المشروع تحت إشراف المعلم.</p>
+      <div class="ip-grid">
+        <div>
+          <h3>إعداد الطلاب</h3>
+          <ul>
+            <li>وسيم ال هادي</li>
+            <li>مراد عقيلي</li>
+            <li>محمد الحازمي</li>
+            <li>مهند عبد الفتاح</li>
+            <li>مؤيد الذروي</li>
+            <li>يوسف الشطري</li>
+          </ul>
+        </div>
+        <div>
+          <h3>إشراف المعلم</h3>
+          <p>البدري باصهي</p>
+        </div>
+      </div>
+      <div class="ip-actions">
+        <a class="btn-primary" href="index.html" role="button">رجوع</a>
+        <a class="btn-outline" href="#top">أعلى الصفحة</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>GreenCode</h4>
+        <p>مشروع مدرسي يربط بين التقنية والبيئة لخلق أثر مجتمعي وتعليمي.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">عن المبادرة</a>
+        <a href="#how">كيف نعمل</a>
+        <a href="#contact">تواصل</a>
+      </div>
+      <div>
+        <small>© 2025 جميع الحقوق محفوظة</small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
